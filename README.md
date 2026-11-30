@@ -13,11 +13,11 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://satretdinov.dev">
-    <img width="320" src="assets/avatar.webp" alt="3D avatar of Alexander typing at a desk" />
-  </a>
-</p>
+## 🧑‍💻 About me
+
+- 🤖 Most of the time I write **Go** and **TypeScript**
+- 🌐 Background in full-stack web: React, Node.js, PHP / Laravel
+- ✉️ Feel free to reach out at [satretdinovalexander@gmail.com](mailto:satretdinovalexander@gmail.com)
 
 ## 📊 GitHub stats
 
