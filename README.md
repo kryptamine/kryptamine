@@ -6,16 +6,16 @@
 
 <p align="center">
   <a href="https://satretdinov.dev">
-    <img width="320" src="assets/avatar.webp" alt="3D avatar of Alexander typing at a desk" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/satretdinov.dev-Visit_my_site_%E2%86%92-2F81F7?style=for-the-badge&labelColor=21262D&logo=googlechrome&logoColor=white" />
+      <img src="https://img.shields.io/badge/satretdinov.dev-Visit_my_site_%E2%86%92-0A66C2?style=for-the-badge&labelColor=24292F&logo=googlechrome&logoColor=white" alt="Visit satretdinov.dev" />
+    </picture>
   </a>
 </p>
 
 <p align="center">
   <a href="https://satretdinov.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/satretdinov.dev-Visit_my_site_%E2%86%92-2F81F7?style=for-the-badge&labelColor=21262D&logo=googlechrome&logoColor=white" />
-      <img src="https://img.shields.io/badge/satretdinov.dev-Visit_my_site_%E2%86%92-0A66C2?style=for-the-badge&labelColor=24292F&logo=googlechrome&logoColor=white" alt="Visit satretdinov.dev" />
-    </picture>
+    <img width="320" src="assets/avatar.webp" alt="3D avatar of Alexander typing at a desk" />
   </a>
 </p>
 
