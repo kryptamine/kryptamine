@@ -17,8 +17,6 @@
       <img src="https://img.shields.io/badge/satretdinov.dev-Visit_my_site_%E2%86%92-0A66C2?style=for-the-badge&labelColor=24292F&logo=googlechrome&logoColor=white" alt="Visit satretdinov.dev" />
     </picture>
   </a>
-  <br />
-  <sub>Projects, experience, and this desk in interactive 3D</sub>
 </p>
 
 ## 📊 GitHub stats
